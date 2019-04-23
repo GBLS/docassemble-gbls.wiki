@@ -1,9 +1,13 @@
+# Explanation
+All of the fields below are available inside a Docassemble interview when launched from Legal Server.
+To reference them inside a Microsoft Word template, use {{ }} to surround the variable's name.
 
 ## Variables that are always available
 * today() (prints today's date)
 
 ## Variable names imported and cleaned up from Legal Server
 
+* ls_fields['case_email'] (email address for the case)
 * client (prints full name of the client)
     * client.name.first
     * client.name.middle
@@ -29,34 +33,34 @@
 ## Variables from Legal Server that aren't cleaned up
 Note: we could make more variables available by adding them to the case profile--not as selects but as just a display of the variable. They come into Docassemble using Legal Server's internal field name.
 
-* additional_language_information
-* adverse_parties
-* all_phone_numbers
-* case_email
-* date_of_birth
-* full_address
-* id
-* initiating_user
-* initiating_user_email_address
-* intake_date
-* interpreter_needed
-* name
-* problem_statement
-* referred_by
-* sidebar_address
-* sidebar_advocate
-* sidebar_assignment_office
-* sidebar_assignment_program
-* sidebar_disposition_current_level_of_service_case_status_date_open
-* sidebar_domestic_violence
-* sidebar_email
-* sidebar_funding_code
-* sidebar_home_phone
-* sidebar_lpc
-* sidebar_mobile_phone
-* sidebar_primary_assignment
-* sidebar_slpc
-* sidebar_unsafe_address
-* social_security
-* state_representative
-* state_senator
+* ls_fields['additional_language_information']
+* ls_fields['adverse_parties']
+* ls_fields['all_phone_numbers']
+* ls_fields['case_email']
+* ls_fields['date_of_birth']
+* ls_fields['full_address']
+* ls_fields['id']
+* ls_fields['initiating_user']
+* ls_fields['initiating_user_email_address']
+* ls_fields['intake_date']
+* ls_fields['interpreter_needed']
+* ls_fields['name']
+* ls_fields['problem_statement']
+* ls_fields['referred_by']
+* ls_fields['sidebar_address']
+* ls_fields['sidebar_advocate']
+* ls_fields['sidebar_assignment_office']
+* ls_fields['sidebar_assignment_program']
+* ls_fields['sidebar_disposition_current_level_of_service_case_status_date_open']
+* ls_fields['sidebar_domestic_violence']
+* ls_fields['sidebar_email']
+* ls_fields['sidebar_funding_code']
+* ls_fields['sidebar_home_phone']
+* ls_fields['sidebar_lpc']
+* ls_fields['sidebar_mobile_phone']
+* ls_fields['sidebar_primary_assignment']
+* ls_fields['sidebar_slpc']
+* ls_fields['sidebar_unsafe_address']
+* ls_fields['social_security']
+* ls_fields['state_representative']
+* ls_fields['state_senator']
