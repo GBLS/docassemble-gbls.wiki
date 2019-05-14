@@ -18,6 +18,8 @@ To reference them inside a Microsoft Word template, use {{ }} to surround the va
     * client.email
     * client.mobile_number
     * client.phone_number
+    * client.ssn
+    * client.ssn_last_4
 * client.address (will print full address in block format)
 * client.address.on_one_line() (will print full address on one line)
     * client.address.address (Street address)
