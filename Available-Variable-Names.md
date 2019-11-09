@@ -32,8 +32,20 @@ To reference them inside a Microsoft Word template, use {{ }} to surround the va
 * adverse_parties (list, separated by a comma and with the word and before the last entry if multiple entries)
 * adverse_parties[0] (first adverse party: keep adding to get the rest)
 
+## Listviews
+Listviews in Legal Server will be imported into Docassemble, but will only have a logical name if you choose the option
+to display a label.
+
+Three special listviews:
+* Adverse Parties becomes adverse_parties, with names and addresses parsed.
+* Family Information becomes household, with names, gender, date of birth, etc. parsed
+* Financial Information becomes income, with data transformed into an IncomeList object. E.g., you can use income.total(),
+  currency(income[0].amount(period_to_use=12)) to get the first income as a monthly value, etc. See https://github.com/GBLS/docassemble-income
+
 ## Variables from Legal Server that aren't cleaned up
-Note: we could make more variables available by adding them to the case profile--not as selects but as just a display of the variable. They come into Docassemble using Legal Server's internal field name.
+
+All of the variables below are available, just not put into as nice a variable name. You can refer
+to them in a template like `{{ ls_fields['id'] }}`.
 
 * ls_fields['additional_language_information']
 * ls_fields['adverse_parties']
