@@ -32,7 +32,11 @@ To reference them inside a Microsoft Word template, use {{ }} to surround the va
 * adverse_parties (list, separated by a comma and with the word and before the last entry if multiple entries)
 * adverse_parties[0] (first adverse party: keep adding to get the rest)
 * income (list of incomes)
-* household (list of household members)
+* income.total() provides total annual income. income.total(period_to_use=n) provides annual income / n. (e.g., n=12 is monthly income)
+* household (list of household members) Each member has gender/birthdate attributes. E.g., household[0].birthdate
+* household.spouse is the first person listed as spouse/wife/husband/partner (no support for polygamists)
+* household.children is a list of any family members of kind child/son/daughter/step child/foster child
+* household.guardians is a list of any family members of kind guardian/legal guardian/parent/mother/father/step parent/step mother/step father
 
 ## Listviews
 Listviews in Legal Server will be imported into Docassemble, but will only have a logical name if you choose the option
